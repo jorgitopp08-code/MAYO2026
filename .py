@@ -19,6 +19,7 @@ from gpt4all import GPT4All
 from playsound import playsound
 
 
+
 BOT_NAME = "Jorge"
 WAKE_WORD = "jorge"
 APP_TITLE = "Jorge Pro"
